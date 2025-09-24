@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfDevice xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Device>
+    <DeviceId>1</DeviceId>
+    <DeviceName>new name</DeviceName>
+    <DeviceDescription>new des</DeviceDescription>
+    <ConnectionParameters>
+      <ConnectionParameter>
+        <RegisterAddress>0xaaaa</RegisterAddress>
+        <BaudRate>12</BaudRate>
+        <Parity>1</Parity>
+      </ConnectionParameter>
+    </ConnectionParameters>
+  </Device>
+  <Device>
+    <DeviceId>2</DeviceId>
+    <DeviceName>diviced number 3</DeviceName>
+    <DeviceDescription>this is deviced no 3 </DeviceDescription>
+    <ConnectionParameters>
+      <ConnectionParameter>
+        <RegisterAddress>0xaaaa</RegisterAddress>
+        <BaudRate>12</BaudRate>
+        <Parity>1</Parity>
+      </ConnectionParameter>
+    </ConnectionParameters>
+  </Device>
+</ArrayOfDevice>
